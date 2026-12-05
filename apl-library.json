@@ -1,0 +1,20 @@
+{
+  "name": "pyseto",
+  "package": "pyseto",
+  "version": "1.0.0",
+  "title": "مكتبة pyseto — مكتبة pyseto للغة APL للغة APL",
+  "description": "مكتبة pyseto للغة APL. كلمات عربية للغة APL تلف حزمة pyseto.",
+  "entry": "pyseto_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyseto"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyseto"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyseto"
+}
